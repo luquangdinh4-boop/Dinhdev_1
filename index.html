@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Quang Định Developer - Root máy, up ROM, ép xung CPU - GPU, fix lỗi Android, lập trình, thiết bị di động. Uy tín - An toàn - Bảo mật - Chất lượng.">
+<meta name="keywords" content="Quang Định, Developer, Android, root, up rom, ép xung, sửa lỗi, dịch vụ Android, lập trình">
+<meta property="og:title" content="Quang Định Developer">
+<meta property="og:description" content="Dịch vụ Android & lập trình - Uy tín - An toàn - Bảo mật - Chất lượng">
+<meta property="og:image" content="your-preview-image-link.jpg">
+<meta property="og:url" content="https://yourwebsite.com">
+<title>Quang Định Developer</title>
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<style>
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Font iOS */
+@import url('https://fonts.cdnfonts.com/css/sf-pro-display');
+
+body {
+    font-family: 'SF Pro Display', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background 0.5s, color 0.5s;
+    overflow-x: hidden;
+}
+
+/* Light & Dark mode variables */
+:root {
+    --bg-color: #0d0d0d;
+    --text-color: #fff;
+    --primary-color: #00ffcc;
+    --secondary-color: #1a1a1a;
+    --card-bg: rgba(255,255,255,0.05);
+}
+
+.light-mode {
+    --bg-color: #f8f8f8;
+    --text-color: #000;
+    --secondary-color: #ffffff;
+    --card-bg: rgba(0,0,0,0.05);
+}
+
+/* Loading Screen */
+#loading {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    flex-direction: column;
+}
+#loading-logo {
+    font-size: 2rem;
+    font-weight: bold;
+    animation: rotate 2s linear infinite;
+}
+@keyframes rotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Navigation */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    z-index: 1000;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+}
+nav ul li {
+    margin: 0 20px;
+    position: relative;
+}
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+    position: relative;
+}
+nav ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background-color: var(--primary-color);
+    transition: width 0.3s ease-in-out;
+}
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+/* Sections */
+section {
+    padding: 100px 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.hero {
+    text-align: center;
+}
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+.hero p {
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
+
+/* Cards */
+.card {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px;
+    width: 300px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Grid */
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Footer */
+footer {
+    background-color: var(--secondary-color);
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+}
+
+/* Toggle Mode Button */
+#modeToggle {
+    cursor: pointer;
+    padding: 5px 10px;
+    border: 1px solid var(--primary-color);
+    border-radius: 5px;
+    background: none;
+    color: var(--primary-color);
+}
+</style>
+</head>
+<body>
+
+<div id="loading">
+    <div id="loading-logo">QĐ</div>
+    <p>Đang tải...</p>
+</div>
+
+<nav>
+    <div class="logo">Quang Định Developer</div>
+    <ul>
+        <li><a href="#home">Trang chủ</a></li>
+        <li><a href="#services">Dịch vụ</a></li>
+        <li><a href="#pricing">Bảng giá</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+    </ul>
+    <button id="modeToggle">🌙</button>
+</nav>
+
+<section id="home" class="hero">
+    <h1>Quang Định Developer</h1>
+    <p>Nhận root máy, up ROM, fix treo logo, ép xung CPU - GPU,... - chuyên đồ điện tử, thiết bị di động, lập trình | Thu mua facebook, zalo</p>
+    <p>Uy Tín - An Toàn - Bảo Mật - Chất Lượng</p>
+</section>
+
+<section id="services">
+    <h2>Dịch vụ Android</h2>
+    <div class="grid">
+        <div class="card">Root / Unroot / Ép xung CPU - GPU</div>
+        <div class="card">Up ROM cook, ROM gốc</div>
+        <div class="card">Sửa lỗi mất sóng, Wifi, Bluetooth</div>
+        <div class="card">Mở khóa Google FRP, Samsung Account</div>
+    </div>
+</section>
+
+<section id="pricing">
+    <h2>Bảng giá (demo)</h2>
+    <div class="grid">
+        <div class="card">Root máy: 200k</div>
+        <div class="card">Up ROM: 150k</div>
+        <div class="card">Sửa treo logo: 100k</div>
+        <div class="card">Ép xung CPU - GPU: 250k</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Liên hệ</h2>
+    <p>Facebook: fb.com/yourpage</p>
+    <p>Zalo: 0366170003</p>
+    <p>Telegram: t.me/yourusername</p>
+    <p>Email: your@email.com</p>
+</section>
+
+<footer>
+    <p>© 2025 Quang Định Developer. All rights reserved.</p>
+</footer>
+
+<script>
+// Loading
+window.onload = () => {
+    document.getElementById('loading').style.display = 'none';
+}
+
+// Toggle Light/Dark Mode
+document.getElementById('modeToggle').addEventListener('click', () => {
+    document.body.classList.toggle('light-mode');
+});
+</script>
+
+</body>
+</html>
